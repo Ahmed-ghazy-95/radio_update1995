@@ -14,7 +14,7 @@ local context = activity or service
 local mainHandler = Handler(Looper.getMainLooper())
 local mainDialog = nil
 
-local CURRENT_VERSION = "2.7"
+local CURRENT_VERSION = "2.8"
 local HOSTS = _G.IR_HOSTS or {
   "https://ahmed-ghazy-95.github.io/app_policies/jieshuo/import-resources/",
   "https://raw.githubusercontent.com/Ahmed-ghazy-95/app_policies/main/jieshuo/import-resources/",
